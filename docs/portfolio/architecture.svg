@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title description">
+  <title id="title">PFC Tools · mapa funcional y arquitectura</title>
+  <desc id="description">Diagrama de las siete herramientas, la interfaz web React, el almacenamiento local y las integraciones cloud autenticadas con Supabase y gateway IA. Es una representación de la arquitectura, no una captura de pantalla.</desc>
+  <rect width="1400" height="700" rx="20" fill="#10233a"/>
+
+  <rect x="45" y="46" width="8" height="84" rx="4" fill="#22d3ee"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#edf6ff">
+    <text x="74" y="67" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">PROYECTO ACADÉMICO · SUITE INDUSTRIAL</text>
+    <text x="74" y="111" fill="#ffffff" font-size="46" font-weight="700">PFC Tools</text>
+    <text x="74" y="142" fill="#adc3da" font-size="16">Siete herramientas · un espacio de trabajo · dos modos de operación</text>
+    <rect x="1045" y="55" width="310" height="52" rx="9" fill="#0c2036" stroke="#235673"/>
+    <text x="1200" y="76" text-anchor="middle" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">FRONTEND</text>
+    <text x="1200" y="95" text-anchor="middle" font-size="16" fill="#edf6ff">React 19 · Vite 8 · PWA</text>
+
+    <text x="46" y="195" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">01 / FLUJOS FUNCIONALES</text>
+    <g transform="translate(46 217)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M24 24h18l10 10v23H24z M42 24v11h10 M30 42h15 M30 49h12"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">Fichas técnicas</text><text x="66" y="70" fill="#adc3da" font-size="16">Catálogo + consulta asistida</text>
+    </g>
+    <g transform="translate(378 217)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M22 37l16-12 16 12v23H22z M25 43h26 M29 43v17 M46 43v17 M33 32h10"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">Almacén</text><text x="66" y="70" fill="#adc3da" font-size="16">Simulación y puntuación</text>
+    </g>
+    <g transform="translate(710 217)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M38 24l16 7v12c0 11-8 17-16 21-8-4-16-10-16-21V31z M38 35v11 M38 51h.01"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">Incidencias</text><text x="66" y="70" fill="#adc3da" font-size="16">Registro y seguimiento</text>
+    </g>
+    <g transform="translate(1042 217)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M22 57h35 M25 51V40h7v11 M38 51V32h7v19 M51 51V24h7v27"/>
+      <text x="76" y="44" fill="#f4f9ff" font-size="22" font-weight="700">KPI logístico</text><text x="76" y="70" fill="#adc3da" font-size="16">Seis indicadores operativos</text>
+    </g>
+    <g transform="translate(46 340)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M25 25h28v36H25z M31 35h16 M31 44h5 M41 44h6 M31 52h5 M41 52h6"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">Presupuestos</text><text x="66" y="70" fill="#adc3da" font-size="16">Partidas, edición y PDF</text>
+    </g>
+    <g transform="translate(378 340)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M22 36l17-10 17 10-17 10z M28 40v12l11 6 11-6V40 M56 36v14"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">Formación</text><text x="66" y="70" fill="#adc3da" font-size="16">Competencias y progreso</text>
+    </g>
+    <g transform="translate(710 340)">
+      <rect width="312" height="105" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M23 27h31v25H38l-9 7v-7h-6z M30 38h3 M37 38h3 M44 38h3"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">SONEX</text><text x="66" y="70" fill="#adc3da" font-size="16">Asistente de consultas</text>
+    </g>
+    <g transform="translate(1042 340)">
+      <rect width="312" height="105" rx="12" fill="#14374c" stroke="#2aa8c3" stroke-width="1.5"/>
+      <path stroke="#66dbef" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M23 24h13v13H23z M41 24h13v13H41z M23 42h13v13H23z M41 42h13v13H41z"/>
+      <text x="66" y="44" fill="#f4f9ff" font-size="22" font-weight="700">Dashboard</text><text x="66" y="70" fill="#adc3da" font-size="16">Acceso transversal</text>
+    </g>
+
+    <text x="46" y="494" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">02 / FRONTERAS DE DATOS Y EJECUCIÓN</text>
+    <path d="M700 459v20" stroke="#36bfda" stroke-width="2" fill="none"/>
+    <g transform="translate(46 520)">
+      <rect width="410" height="119" rx="12" fill="#112d40" stroke="#35b3cc" stroke-width="1.5"/>
+      <text x="24" y="32" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">MODO LOCAL</text>
+      <text x="24" y="62" fill="#f4f9ff" font-size="22" font-weight="700">Cálculos + almacenamiento</text>
+      <text x="24" y="88" fill="#adc3da" font-size="16">Navegador · sin credenciales</text>
+    </g>
+    <path d="M466 579h32" stroke="#65bddc" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+    <g transform="translate(510 520)">
+      <rect width="384" height="119" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <text x="24" y="32" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">CLOUD CONFIGURADO</text>
+      <text x="24" y="62" fill="#f4f9ff" font-size="22" font-weight="700">Supabase</text>
+      <text x="24" y="88" fill="#adc3da" font-size="16">Sesión válida · datos y catálogo</text>
+    </g>
+    <path d="M904 579h32" stroke="#65bddc" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+    <g transform="translate(948 520)">
+      <rect width="406" height="119" rx="12" fill="#14263f" stroke="#2e506e" stroke-width="1.3"/>
+      <text x="24" y="32" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6">IA AUTENTICADA</text>
+      <text x="24" y="62" fill="#f4f9ff" font-size="22" font-weight="700">Gateway /api/ai</text>
+      <text x="24" y="88" fill="#adc3da" font-size="16">Vercel Functions · modelos permitidos</text>
+    </g>
+    <text x="46" y="672" font-size="14" fill="#adc3da">Mapa funcional del código · no es una captura ni una prueba de despliegue cloud.</text>
+    <text x="1354" y="672" fill="#78c7e9" font-size="14" font-weight="700" letter-spacing="1.6" text-anchor="end">01 / ARQUITECTURA</text>
+  </g>
+</svg>
