@@ -23,7 +23,8 @@ export default defineConfig({
       },
     },
     {
-      command: 'npm run dev -- --host 127.0.0.1 --port 5174 --strictPort',
+      // A distinct Vite mode isolates the two intentionally concurrent dev servers.
+      command: 'npm run dev -- --host 127.0.0.1 --port 5174 --strictPort --mode e2e-local',
       url: 'http://127.0.0.1:5174',
       reuseExistingServer: !process.env.CI,
       timeout: 120_000,
